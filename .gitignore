@@ -1,0 +1,17 @@
+# Personal data: settings hold local paths, the cache holds text read from your photos
+cache.db
+settings.json
+rules.txt
+errors.log
+
+# Large model files (downloaded with get_model.ps1)
+models/
+
+# Build output and caches
+build/
+dist/
+*.spec
+*.zip
+__pycache__/
+.pytest_cache/
+.venv/
